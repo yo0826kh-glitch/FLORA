@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="FLORA — Opplev blomster på en ny måte gjennom kreative workshops, utstillinger og inspirerende arrangementer."
+    />
+
+    <title>FLORA — Blomsteropplevelser</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"
+      defer
+    ></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body class="page">
+    <header class="header">
+      <div class="container header__inner">
+        <a href="#home" class="logo" aria-label="FLORA — Hjem">
+          FLORA<span class="logo__dot" aria-hidden="true">.</span>
+        </a>
+
+        <nav class="nav" aria-label="Hovedmeny">
+          <a href="#arrangementer" class="nav__link">Arrangementer</a>
+          <a href="#om-oss" class="nav__link">Om oss</a>
+          <a href="#kontakt" class="nav__link">Kontakt</a>
+        </nav>
+
+        <a href="#booking" class="button button--small">
+          BESTILL BILLETTER
+          <svg
+            class="button__arrow"
+            viewBox="0 0 16 16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            aria-hidden="true"
+          >
+            <path d="M4 12L12 4M12 4H5.5M12 4V10.5" />
+          </svg>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="Velkommen til FLORA">
+        <div class="container hero__container">
+          <div class="swiper hero__slider">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide hero__slide">
+                <div class="hero__image-wrapper">
+                  <img
+                    src="images/pexels-dhemer-20413608.jpg"
+                    alt="Dekorert arrangementslokale med hengende blomsteroppsatser og varm belysning"
+                    class="hero__image"
+                  />
+
+                  <span class="hero__eyebrow">FLORAL EXPERIENCES · 2027</span>
+
+                  <h1 class="hero__title">
+                    FLORA
+                    <span class="hero__title-accent">in bloom.</span>
+                  </h1>
+
+                  <p class="hero__description">
+                    Opplev blomster på en ny måte. Kreative workshops,
+                    utstillinger og inspirerende møter.
+                  </p>
+
+                  <a href="#arrangementer" class="hero__button">
+                    Utforsk arrangementer
+                    <svg
+                      class="icon-arrow-ne"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 12L12 4M12 4H5.5M12 4V10.5" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+
+              <div class="swiper-slide hero__slide">
+                <div class="hero__image-wrapper">
+                  <img
+                    src="images/evie-s-I8SN6pnBjgs-unsplash.jpg"
+                    alt="Blomsterkomposisjon i duse farger mot mørk bakgrunn"
+                    class="hero__image"
+                  />
+
+                  <span class="hero__eyebrow">CREATIVE WORKSHOPS · 2027</span>
+
+                  <h2 class="hero__title">
+                    CREATE
+                    <span class="hero__title-accent">with nature.</span>
+                  </h2>
+
+                  <p class="hero__description">
+                    Utforsk kreativiteten gjennom blomster, farger og personlige
+                    komposisjoner.
+                  </p>
+
+                  <a href="#arrangementer" class="hero__button">
+                    Finn din workshop
+                    <svg
+                      class="icon-arrow-ne"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 12L12 4M12 4H5.5M12 4V10.5" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+
+              <div class="swiper-slide hero__slide">
+                <div class="hero__image-wrapper">
+                  <img
+                    src="images/pexels-suki-lee-110686949-30120870.jpg"
+                    alt="Nærbilde av rosa orkideer mot mørk bakgrunn"
+                    class="hero__image"
+                  />
+
+                  <span class="hero__eyebrow">FLORAL ART · 2027</span>
+
+                  <h2 class="hero__title">
+                    BEYOND
+                    <span class="hero__title-accent">the ordinary.</span>
+                  </h2>
+
+                  <p class="hero__description">
+                    Oppdag blomster som kunst gjennom unike utstillinger og
+                    visuelle opplevelser.
+                  </p>
+
+                  <a href="#arrangementer" class="hero__button">
+                    Oppdag utstillinger
+                    <svg
+                      class="icon-arrow-ne"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 12L12 4M12 4H5.5M12 4V10.5" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__controls">
+            <div class="hero__pagination" aria-label="Lysbildeindikator"></div>
+
+            <div class="hero__navigation">
+              <button
+                type="button"
+                class="hero__nav-button hero__nav-button--prev"
+                aria-label="Forrige bilde"
+              >
+                <svg
+                  class="hero__nav-icon"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  aria-hidden="true"
+                >
+                  <path d="M13 8H3M7 4L3 8L7 12" />
+                </svg>
+              </button>
+
+              <button
+                type="button"
+                class="hero__nav-button hero__nav-button--next"
+                aria-label="Neste bilde"
+              >
+                <svg
+                  class="hero__nav-icon"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  aria-hidden="true"
+                >
+                  <path d="M3 8H13M9 4L13 8L9 12" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro" id="om-oss">
+        <div class="container">
+          <div class="intro__top">
+            <span class="intro__label">01 / OM FLORA</span>
+            <span class="intro__caption">A WORLD OF FLORAL EXPERIENCES</span>
+          </div>
+
+          <div class="intro__grid">
+            <h2 class="intro__title">
+              Blomster er
+              <span>mer enn</span>
+              kunst.
+            </h2>
+
+            <div class="intro__content">
+              <span class="intro__line" aria-hidden="true"></span>
+
+              <p class="intro__text">
+                Vi skaper rom for kreativitet, inspirasjon og nye opplevelser.
+                Gjennom workshops, utstillinger og arrangementer inviterer vi
+                deg til å utforske blomsterkunsten på din egen måte.
+              </p>
+
+              <a href="#arrangementer" class="intro__link">
+                Utforsk vår verden
+                <svg
+                  class="intro__link-icon"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  aria-hidden="true"
+                >
+                  <path d="M4 12L12 4M12 4H5.5M12 4V10.5" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="intro__visual">
+            <div class="intro__image-wrapper">
+              <img
+                src="images/yeh-xintong-xIvGsiJX4LE-unsplash.jpg"
+                alt="Hengende installasjon av tørkede palmeblader og blomster i taket"
+                class="intro__image"
+              />
+            </div>
+
+            <div class="intro__side">
+              <span class="intro__side-number">01</span>
+
+              <p class="intro__side-text">
+                Skapt med naturen. Formet av kreativitet.
+              </p>
+
+              <span class="intro__side-year">EST. 2027</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="events" id="arrangementer">
+        <div class="container">
+          <div class="events__top">
+            <span>02 / ARRANGEMENTER</span>
+            <span>FLORAL EXPERIENCES · 2027</span>
+          </div>
+
+          <div class="events__header">
+            <h2 class="events__heading">
+              Find your
+              <span>next experience.</span>
+            </h2>
+
+            <p class="events__intro">
+              Oppdag blomsterkunsten gjennom kreative workshops, inspirerende
+              utstillinger og unike møter.
+            </p>
+          </div>
+
+          <div class="events__grid">
+            <article class="event event--featured">
+              <div class="event__image-wrap">
+                <img
+                  src="images/taylor-heery-pLQuWniq9kU-unsplash.jpg"
+                  alt="Hender som setter sammen en blomsteroppsats i en keramikkskål på mørkt bord"
+                  class="event__image"
+                />
+
+                <span class="event__image-label">01 / WORKSHOP</span>
+                <span class="event__image-arrow" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  >
+                    <path d="M4 12L12 4M12 4H5.5M12 4V10.5" />
+                  </svg>
+                </span>
+              </div>
+
+              <div class="event__details">
+                <div class="event__date">
+                  <span class="event__day">15</span>
+                  <span class="event__month">MAR<br />2027</span>
+                </div>
+
+                <div class="event__content">
+                  <span class="event__category">CREATIVE WORKSHOP</span>
+
+                  <h3 class="event__title">The Art of Flower Design</h3>
+
+                  <p>
+                    Utforsk form, farge og komposisjon gjennom en kreativ
+                    blomsteropplevelse.
+                  </p>
+                </div>
+
+                <div class="event__action">
+                  <span class="event__price">850 NOK / PERSON</span>
+
+                  <button class="event__button" type="button" data-event-id="1">
+                    Bestill plass
+                    <svg
+                      class="event__button-icon"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 12L12 4M12 4H5.5M12 4V10.5" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="event">
+              <div class="event__image-wrap">
+                <img
+                  src="images/popelier-jens-jse68sb2grw-unsplash.jpg"
+                  alt="Utstillingskjole dekket av gule og blå blomster i et gallerirom"
+                  class="event__image"
+                />
+
+                <span class="event__image-label">02 / EXHIBITION</span>
+                <span class="event__image-arrow" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  >
+                    <path d="M4 12L12 4M12 4H5.5M12 4V10.5" />
+                  </svg>
+                </span>
+              </div>
+
+              <div class="event__details">
+                <div class="event__date">
+                  <span class="event__day">22</span>
+                  <span class="event__month">MAR<br />2027</span>
+                </div>
+
+                <div class="event__content">
+                  <span class="event__category">FLORAL EXHIBITION</span>
+
+                  <h3 class="event__title">Floral Art Exhibition</h3>
+
+                  <p>
+                    En visuell opplevelse der blomster møter kunst og kreativ
+                    utfoldelse.
+                  </p>
+                </div>
+
+                <div class="event__action">
+                  <span class="event__price">350 NOK / PERSON</span>
+
+                  <button class="event__button" type="button" data-event-id="2">
+                    Bestill plass
+                    <svg
+                      class="event__button-icon"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 12L12 4M12 4H5.5M12 4V10.5" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="event">
+              <div class="event__image-wrap">
+                <img
+                  src="images/anita-austvika-5hxvSZsDqU0-unsplash.jpg"
+                  alt="Vårblomster i rosa og hvitt i en hvit keramikkvase mot rosa vegg"
+                  class="event__image"
+                />
+
+                <span class="event__image-label">03 / SEASONAL EVENT</span>
+                <span class="event__image-arrow" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  >
+                    <path d="M4 12L12 4M12 4H5.5M12 4V10.5" />
+                  </svg>
+                </span>
+              </div>
+
+              <div class="event__details">
+                <div class="event__date">
+                  <span class="event__day">05</span>
+                  <span class="event__month">APR<br />2027</span>
+                </div>
+
+                <div class="event__content">
+                  <span class="event__category">SEASONAL EXPERIENCE</span>
+
+                  <h3 class="event__title">A Spring Celebration</h3>
+
+                  <p>
+                    Feir våren med blomster, farger og inspirerende opplevelser.
+                  </p>
+                </div>
+
+                <div class="event__action">
+                  <span class="event__price">590 NOK / PERSON</span>
+
+                  <button class="event__button" type="button" data-event-id="3">
+                    Bestill plass
+                    <svg
+                      class="event__button-icon"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 12L12 4M12 4H5.5M12 4V10.5" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking" id="booking">
+        <div class="container">
+          <div class="booking__top">
+            <span>03 / BOOKING</span>
+            <span>YOUR NEXT EXPERIENCE STARTS HERE</span>
+          </div>
+
+          <div class="booking__layout">
+            <article class="booking__event-card" id="bookingCard">
+              <div class="booking__card-image-wrap">
+                <img
+                  src="images/maria-lupan-9xKGqniW6sI-unsplash.jpg"
+                  data-default-image="images/maria-lupan-9xKGqniW6sI-unsplash.jpg"
+                  alt="Artikulert trehånd på grå blokker med en gul blomst"
+                  class="booking__card-image"
+                  id="bookingImage"
+                />
+
+                <span class="booking__card-category" id="bookingCategory">
+                  BOOKING SUMMARY
+                </span>
+
+                <span class="booking__card-number">FLORA / 2027</span>
+              </div>
+
+              <div class="booking__card-content">
+                <div class="booking__card-heading">
+                  <span class="booking__card-status" id="bookingStatus">
+                    IKKE VALGT
+                  </span>
+
+                  <span class="booking__card-label">YOUR SELECTION</span>
+                </div>
+
+                <h2 class="booking__card-title" id="bookingTitle">
+                  Ingen event valgt ennå
+                </h2>
+
+                <p class="booking__card-description" id="bookingDescription">
+                  Velg en workshop eller utstilling i programmet over.
+                </p>
+
+                <p class="booking__card-meta" id="bookingMeta">
+                  Arrangementsdetaljer vises her.
+                </p>
+
+                <div class="booking__card-prices">
+                  <div class="booking__card-price">
+                    <span>Billettpris</span>
+                    <strong id="bookingPrice">0 NOK</strong>
+                  </div>
+
+                  <div class="booking__card-quantity">
+                    <span>Antall billetter</span>
+                    <strong id="bookingQuantity">1 stk</strong>
+                  </div>
+                </div>
+
+                <div class="booking__card-total">
+                  <span>Totalpris</span>
+                  <strong id="bookingTotal">0 NOK</strong>
+                </div>
+              </div>
+            </article>
+
+            <div class="booking__panel">
+              <div class="booking__form-header">
+                <span class="booking__form-label">YOUR EXPERIENCE</span>
+                <h2>Reserver din plass.</h2>
+              </div>
+
+              <form class="booking__form" id="bookingForm">
+                <div class="booking__field">
+                  <label for="eventSelect">Velg arrangement</label>
+
+                  <select id="eventSelect" name="event" required>
+                    <option value="">Velg et arrangement</option>
+                    <option value="1">The Art of Flower Design</option>
+                    <option value="2">Floral Art Exhibition</option>
+                    <option value="3">A Spring Celebration</option>
+                  </select>
+                </div>
+
+                <div class="booking__field">
+                  <label for="ticketCount">Antall billetter</label>
+
+                  <select id="ticketCount" name="tickets" required>
+                    <option value="1">1 billett</option>
+                    <option value="2">2 billetter</option>
+                    <option value="3">3 billetter</option>
+                    <option value="4">4 billetter</option>
+                    <option value="5">5 billetter</option>
+                  </select>
+                </div>
+
+                <div class="booking__form-row">
+                  <div class="booking__field">
+                    <label for="customerName">Fullt navn</label>
+
+                    <input
+                      type="text"
+                      id="customerName"
+                      name="name"
+                      placeholder="Ditt navn"
+                      autocomplete="name"
+                      required
+                    />
+                  </div>
+
+                  <div class="booking__field">
+                    <label for="customerEmail">E-post</label>
+
+                    <input
+                      type="email"
+                      id="customerEmail"
+                      name="email"
+                      placeholder="din@epost.no"
+                      autocomplete="email"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="booking__form-bottom">
+                  <p class="booking__disclaimer">
+                    Ved å sende inn bestillingen bekrefter du at opplysningene
+                    dine er riktige.
+                  </p>
+
+                  <button class="booking__submit" type="submit">
+                    <span>Bekreft bestilling</span>
+                    <svg
+                      class="booking__submit-arrow"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 12L12 4M12 4H5.5M12 4V10.5" />
+                    </svg>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="booking-modal" id="bookingModal" hidden>
+        <div class="booking-modal__overlay" data-modal-close></div>
+
+        <div
+          class="booking-modal__dialog"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="bookingModalTitle"
+          aria-describedby="bookingModalText"
+          tabindex="-1"
+        >
+          <button
+            class="booking-modal__close"
+            type="button"
+            aria-label="Lukk vinduet"
+            data-modal-close
+          >
+            <span aria-hidden="true">&times;</span>
+          </button>
+
+          <span class="booking-modal__label">BOOKING CONFIRMATION</span>
+
+          <h2 class="booking-modal__title" id="bookingModalTitle">
+            Takk for din bestilling.
+          </h2>
+
+          <p class="booking-modal__text" id="bookingModalText">
+            Din booking er bekreftet.
+          </p>
+
+          <div class="booking-modal__details">
+            <div class="booking-modal__row">
+              <span>Navn</span>
+              <strong id="modalName"></strong>
+            </div>
+
+            <div class="booking-modal__row">
+              <span>Arrangement</span>
+              <strong id="modalEvent"></strong>
+            </div>
+
+            <div class="booking-modal__row">
+              <span>Dato</span>
+              <strong id="modalDate"></strong>
+            </div>
+
+            <div class="booking-modal__row">
+              <span>Antall billetter</span>
+              <strong id="modalQuantity"></strong>
+            </div>
+
+            <div class="booking-modal__row booking-modal__row--total">
+              <span>Totalpris</span>
+              <strong id="modalTotal"></strong>
+            </div>
+          </div>
+
+          <p class="booking-modal__email" id="modalEmail"></p>
+
+          <button
+            class="booking-modal__new-booking"
+            id="newBookingButton"
+            type="button"
+          >
+            <span>Start ny booking</span>
+            <svg
+              class="booking-modal__icon"
+              viewBox="0 0 16 16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              aria-hidden="true"
+            >
+              <path d="M4 12L12 4M12 4H5.5M12 4V10.5" />
+            </svg>
+          </button>
+
+          <span class="booking-modal__footer">FLORA · 2027</span>
+        </div>
+      </div>
+
+      <section class="contact" id="kontakt">
+        <div class="container">
+          <div class="contact__header">
+            <span class="contact__number">04 / GET IN TOUCH</span>
+
+            <h2 class="contact__title">
+              La oss møtes
+              <span>i blomster.</span>
+            </h2>
+          </div>
+
+          <div class="contact__layout">
+            <div class="contact__info">
+              <p class="contact__intro">
+                Enten du har spørsmål, ønsker å besøke studioet eller bare vil
+                si hei – vi vil gjerne høre fra deg.
+              </p>
+
+              <div class="contact__details">
+                <div class="contact__item">
+                  <span class="contact__label">BESØK OSS</span>
+
+                  <address class="contact__address">
+                    FLORA Studio<br />
+                    Akersgata 42<br />
+                    0180 Oslo, Norge
+                  </address>
+                </div>
+
+                <div class="contact__item">
+                  <span class="contact__label">SKRIV TIL OSS</span>
+
+                  <a class="contact__email" href="mailto:hei@flora.no">
+                    hei@flora.no
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact__socials">
+                <a
+                  class="contact__social-link"
+                  href="https://www.instagram.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="5" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle
+                      class="contact__social-dot"
+                      cx="17.5"
+                      cy="6.5"
+                      r="1"
+                    />
+                  </svg>
+                </a>
+
+                <a
+                  class="contact__social-link"
+                  href="https://www.facebook.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Facebook"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M14 21v-8h3l.5-4H14V7c0-1.2.4-2 2-2h1.6V1.4C16.8 1.2 15.7 1 14.5 1 11.5 1 9.5 2.8 9.5 6.2V9H6v4h3.5v8H14z"
+                    />
+                  </svg>
+                </a>
+
+                <a
+                  class="contact__social-link"
+                  href="https://www.pinterest.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Pinterest"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.1-1.9 0-2.8l1.3-5.5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.7 1.3 1.5 0 .9-.6 2.3-.9 3.6-.3 1.1.5 2 1.6 2 1.9 0 3.3-2 3.3-4.9 0-2.5-1.8-4.3-4.4-4.3-3 0-4.8 2.2-4.8 4.5 0 .9.3 1.9.8 2.4.1.1.1.3.1.4l-.3 1.1c0 .2-.2.3-.4.2-1.3-.6-2.1-2.4-2.1-3.9 0-3.2 2.3-6.2 6.8-6.2 3.6 0 6.4 2.6 6.4 6.1 0 3.6-2.3 6.6-5.5 6.6-1.1 0-2.2-.6-2.6-1.3l-.7 2.7c-.3 1-.9 2-1.3 2.7A10 10 0 1 0 12 2z"
+                    />
+                  </svg>
+                </a>
+              </div>
+
+              <p class="contact__note">
+                Vi gleder oss til å ønske deg velkommen.
+              </p>
+            </div>
+
+            <div class="contact__map-wrap">
+              <div class="contact__map">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2000.0273424270863!2d10.74311507757874!3d59.915093563995484!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46416e62e18196e5%3A0x21d82d4fb8b1392c!2sAkersgata%2042%2C%200180%20Oslo!5e0!3m2!1sru!2sno!4v1797511943674!5m2!1sru!2sno"
+                  width="100%"
+                  height="100%"
+                  title="Kart over FLORA Studio, Akersgata 42, Oslo"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                ></iframe>
+              </div>
+
+              <div class="contact__map-caption">
+                <span>AKERSGATA 42</span>
+                <span>OSLO · NORWAY</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__main">
+          <a href="#home" class="footer__logo">FLORA</a>
+
+          <nav class="footer__nav" aria-label="Bunntekstmeny">
+            <a href="#home">Hjem</a>
+            <a href="#om-oss">Om oss</a>
+            <a href="#arrangementer">Arrangementer</a>
+            <a href="#booking">Booking</a>
+            <a href="#kontakt">Kontakt</a>
+          </nav>
+
+          <a href="#home" class="footer__top">
+            BACK TO TOP
+            <svg
+              class="footer__top-icon"
+              viewBox="0 0 16 16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              aria-hidden="true"
+            >
+              <path d="M8 13V3M4 7L8 3L12 7" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="footer__bottom">
+          <span>© 2027 FLORA</span>
+          <span>ALL RIGHTS RESERVED</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
